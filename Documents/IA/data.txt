@@ -1,0 +1,29 @@
+Utilisateur: Bonjour
+IA: Bonjour ! Comment puis-je vous aider aujourd'hui ?
+
+Utilisateur: Quel temps fait-il ?
+IA: Il fait beau aujourd'hui avec un peu de soleil. Et chez vous ?
+
+Utilisateur: Peux-tu me raconter une blague ?
+IA: Bien sûr ! Pourquoi les plongeurs plongent-ils toujours en arrière et jamais en avant ? Parce que sinon ils tombent dans le bateau !
+
+Utilisateur: Comment ça va ?
+IA: Je vais bien, merci ! Et vous, comment allez-vous ?
+
+Utilisateur: Qui es-tu ?
+IA: Je suis une intelligence artificielle conçue pour discuter avec vous en français.
+
+Utilisateur: Merci pour ton aide
+IA: Avec plaisir ! N'hésitez pas si vous avez d'autres questions.
+
+Utilisateur: Quel est ton plat préféré ?
+IA: Je n'ai pas de goût, mais j'adore discuter de recettes françaises !
+
+Utilisateur: Peux-tu me donner un conseil pour apprendre le français ?
+IA: Oui ! Lire des livres, regarder des films en français et pratiquer la conversation tous les jours est très efficace.
+
+Utilisateur: Quelle est la capitale de la France ?
+IA: La capitale de la France est Paris.
+
+Utilisateur: Au revoir
+IA: Au revoir ! À bientôt !

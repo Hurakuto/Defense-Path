@@ -1,0 +1,339 @@
+/* ===== TITRE POKEMON ===== */
+#game-title {
+    -fx-font-size: 40px;
+    /* Un peu plus petit que le menu Start pour laisser de la place */
+    -fx-font-family: "Arial Black";
+    -fx-fill: #FFCB05;
+    /* Jaune Pokémon */
+    -fx-stroke: #2A75BB;
+    /* Bleu Pokémon */
+    -fx-stroke-width: 2px;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.6), 10, 0, 0, 5);
+}
+
+/* Style global pour les listes */
+.list-view {
+    -fx-background-color: rgba(43, 43, 43, 0.95);
+    /* Légère transparence pour voir le fond */
+    -fx-background-radius: 10;
+    -fx-border-color: #444;
+    -fx-border-radius: 5;
+    -fx-padding: 5;
+    -fx-max-height: 250px;
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.5), 5, 0, 0, 2);
+}
+
+.list-view .list-cell {
+    -fx-border-color: transparent;
+    -fx-border-width: 0;
+    -fx-background-insets: 0;
+}
+
+/* ===== CARD POKEMON ===== */
+.pokemon-card {
+    -fx-background-color: rgba(255, 255, 255, 0.95);
+    /* Opaque mais doux */
+    -fx-border-color: #dcdcdc;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 6;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.3), 3, 0, 0, 2);
+}
+
+.pokemon-card:hover {
+    -fx-background-color: #ffffff;
+}
+
+/* ===== NOM POKEMON ===== */
+.pokemon-name {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+    /* <-- AJOUT : Force le nom en gris très foncé */
+}
+
+/* ===== BOUTONS START ET AJOUTER ===== */
+.start-button {
+    -fx-background-color: #CC0000;
+    /* Rouge Pokeball */
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    /* Taille adaptée pour "Ajouter" et "Démarrer" */
+    -fx-font-weight: bold;
+    -fx-font-family: "Arial";
+    -fx-background-radius: 20;
+    -fx-border-radius: 20;
+    -fx-border-color: white;
+    -fx-border-width: 2px;
+    -fx-padding: 10px 20px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.4), 5, 0, 0, 3);
+}
+
+.start-button:hover {
+    -fx-background-color: #FF0000;
+    -fx-cursor: hand;
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+.start-button:pressed {
+    -fx-background-color: #990000;
+    -fx-scale-x: 0.95;
+    -fx-scale-y: 0.95;
+}
+
+/* ===== BOUTON DELETE ===== */
+.delete-button {
+    -fx-background-color: #ff4d4d;
+    -fx-text-fill: white;
+    -fx-background-radius: 6;
+    -fx-font-weight: bold;
+}
+
+.delete-button:hover {
+    -fx-background-color: #ff1a1a;
+}
+
+/* ===== COMBOBOX GENERIQUE ===== */
+.combo-box {
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-border-color: #dcdcdc;
+}
+
+/* <-- Force le texte en sombre dans les ComboBox de Talents et d'Objets (hors attaques) */
+.combo-box:not(.attack-combo) > .list-cell {
+    -fx-text-fill: #2c3e50 !important;
+}
+
+/* ===== COMBOBOX ATTAQUES (BASE) ===== */
+.attack-combo {
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-border-color: #cbd5e1;
+    -fx-background-color: white;
+    -fx-font-size: 12px;
+}
+
+.attack-combo .list-cell {
+    -fx-padding: 4 6 4 6;
+    -fx-text-fill: #334155;
+}
+
+.attack-combo .arrow-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0 8 0 0;
+}
+
+.attack-combo .arrow {
+    -fx-background-color: #475569;
+}
+
+.attack-combo:hover,
+.attack-combo:focused {
+    -fx-border-color: #3b82f6;
+}
+
+.combo-box-popup .list-view {
+    -fx-background-color: white;
+    -fx-border-color: #cbd5e1;
+}
+
+.combo-box-popup .list-cell {
+    -fx-padding: 6;
+    -fx-text-fill: #334155;
+}
+
+.combo-box-popup .list-cell:hover {
+    -fx-background-color: #e2e8f0;
+}
+
+.list-cell.attack-option {
+    -fx-text-fill: #334155;
+}
+
+.list-cell.attack-option:hover {
+    -fx-background-color: #e2e8f0;
+}
+
+.combo-box-popup .list-cell:selected {
+    -fx-background-color: linear-gradient(to bottom right, #FFCB05, #f39c12) !important;
+    -fx-text-fill: #2A75BB !important;
+    -fx-font-weight: bold;
+    -fx-effect: innershadow(three-pass-box, rgba(0,0,0,0.3), 5, 0, 0, 1);
+}
+
+/* ===== COULEURS DE FOND PAR TYPE ===== */
+.type-normal {
+    -fx-background-color: #A0A2A0;
+}
+
+.type-fire {
+    -fx-background-color: #E72324;
+}
+
+.type-water {
+    -fx-background-color: #6390F0;
+}
+
+.type-electric {
+    -fx-background-color: #F7D02C;
+}
+
+.type-grass {
+    -fx-background-color: #3DA224;
+}
+
+.type-ice {
+    -fx-background-color: #3DD9FF;
+}
+
+.type-fighting {
+    -fx-background-color: #b14640;
+}
+
+.type-poison {
+    -fx-background-color: #923FCC;
+}
+
+.type-ground {
+    -fx-background-color: #92501B;
+}
+
+.type-flying {
+    -fx-background-color: #82BAEF;
+}
+
+.type-psychic {
+    -fx-background-color: #EF3F7A;
+}
+
+.type-bug {
+    -fx-background-color: #92A212;
+}
+
+.type-rock {
+    -fx-background-color: #5a4f1a;
+}
+
+.type-ghost {
+    -fx-background-color: #703F70;
+}
+
+.type-dragon {
+    -fx-background-color: #4F60E2;
+}
+
+.type-dark {
+    -fx-background-color: #4F3F3D;
+}
+
+.type-steel {
+    -fx-background-color: #60A2B9;
+}
+
+.type-fairy {
+    -fx-background-color: #D685AD;
+}
+
+.type-default {
+    -fx-background-color: white;
+}
+
+/* ===== TEXTE ET FLECHE EN BLANC POUR LES TYPES COLORES ===== */
+.type-normal.attack-combo .list-cell,
+.type-normal.attack-combo>.list-cell,
+.type-fire.attack-combo .list-cell,
+.type-fire.attack-combo>.list-cell,
+.type-water.attack-combo .list-cell,
+.type-water.attack-combo>.list-cell,
+.type-electric.attack-combo .list-cell,
+.type-electric.attack-combo>.list-cell,
+.type-grass.attack-combo .list-cell,
+.type-grass.attack-combo>.list-cell,
+.type-ice.attack-combo .list-cell,
+.type-ice.attack-combo>.list-cell,
+.type-fighting.attack-combo .list-cell,
+.type-fighting.attack-combo>.list-cell,
+.type-poison.attack-combo .list-cell,
+.type-poison.attack-combo>.list-cell,
+.type-ground.attack-combo .list-cell,
+.type-ground.attack-combo>.list-cell,
+.type-flying.attack-combo .list-cell,
+.type-flying.attack-combo>.list-cell,
+.type-psychic.attack-combo .list-cell,
+.type-psychic.attack-combo>.list-cell,
+.type-bug.attack-combo .list-cell,
+.type-bug.attack-combo>.list-cell,
+.type-rock.attack-combo .list-cell,
+.type-rock.attack-combo>.list-cell,
+.type-ghost.attack-combo .list-cell,
+.type-ghost.attack-combo>.list-cell,
+.type-dragon.attack-combo .list-cell,
+.type-dragon.attack-combo>.list-cell,
+.type-dark.attack-combo .list-cell,
+.type-dark.attack-combo>.list-cell,
+.type-steel.attack-combo .list-cell,
+.type-steel.attack-combo>.list-cell,
+.type-fairy.attack-combo .list-cell,
+.type-fairy.attack-combo>.list-cell {
+    -fx-text-fill: white;
+}
+
+.type-normal.attack-combo .arrow,
+.type-fire.attack-combo .arrow,
+.type-water.attack-combo .arrow,
+.type-electric.attack-combo .arrow,
+.type-grass.attack-combo .arrow,
+.type-ice.attack-combo .arrow,
+.type-fighting.attack-combo .arrow,
+.type-poison.attack-combo .arrow,
+.type-ground.attack-combo .arrow,
+.type-flying.attack-combo .arrow,
+.type-psychic.attack-combo .arrow,
+.type-bug.attack-combo .arrow,
+.type-rock.attack-combo .arrow,
+.type-ghost.attack-combo .arrow,
+.type-dragon.attack-combo .arrow,
+.type-dark.attack-combo .arrow,
+.type-steel.attack-combo .arrow,
+.type-fairy.attack-combo .arrow {
+    -fx-background-color: white;
+}
+
+/* Reset explicite pour le type par défaut (Sombre sur Blanc) */
+.type-default.attack-combo .list-cell {
+    -fx-text-fill: #334155;
+    -fx-background-color: white;
+}
+
+.type-default.attack-combo .arrow {
+    -fx-background-color: #475569;
+}
+
+/* Appliquer la couleur de fond directement à la cellule */
+.list-cell.type-normal { -fx-background-color: #A0A2A0; -fx-text-fill: white !important; }
+.list-cell.type-fire { -fx-background-color: #E72324; -fx-text-fill: white !important; }
+.list-cell.type-water { -fx-background-color: #6390F0; -fx-text-fill: white !important; }
+.list-cell.type-electric { -fx-background-color: #F7D02C; -fx-text-fill: white !important; }
+.list-cell.type-grass { -fx-background-color: #3DA224; -fx-text-fill: white !important; }
+.list-cell.type-ice { -fx-background-color: #3DD9FF; -fx-text-fill: white !important; }
+.list-cell.type-fighting { -fx-background-color: #b14640; -fx-text-fill: white !important; }
+.list-cell.type-poison { -fx-background-color: #923FCC; -fx-text-fill: white !important; }
+.list-cell.type-ground { -fx-background-color: #92501B; -fx-text-fill: white !important; }
+.list-cell.type-flying { -fx-background-color: #82BAEF; -fx-text-fill: white !important; }
+.list-cell.type-psychic { -fx-background-color: #EF3F7A; -fx-text-fill: white !important; }
+.list-cell.type-bug { -fx-background-color: #92A212; -fx-text-fill: white !important; }
+.list-cell.type-rock { -fx-background-color: #5a4f1a; -fx-text-fill: white !important; }
+.list-cell.type-ghost { -fx-background-color: #703F70; -fx-text-fill: white !important; }
+.list-cell.type-dragon { -fx-background-color: #4F60E2; -fx-text-fill: white !important; }
+.list-cell.type-dark { -fx-background-color: #4F3F3D; -fx-text-fill: white !important; }
+.list-cell.type-steel { -fx-background-color: #60A2B9; -fx-text-fill: white !important; }
+.list-cell.type-fairy { -fx-background-color: #D685AD; -fx-text-fill: white !important; }
+
+/* Empêcher le survol de gâcher la visibilité (optionnel) */
+.list-cell.type-fire:hover {
+    -fx-brightness: 1.2;
+}

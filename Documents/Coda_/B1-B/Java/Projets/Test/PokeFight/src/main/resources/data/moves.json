@@ -1,0 +1,96 @@
+[
+  { "id": 1,  "name": "Flammèche",       "typeId": 2,  "passiveId": 19, "categoryId": 2, "power": 40  },
+  { "id": 2,  "name": "Pistolet à O",     "typeId": 3,  "passiveId": 0,  "categoryId": 2, "power": 40  },
+  { "id": 3,  "name": "Éclair",           "typeId": 4,  "passiveId": 20, "categoryId": 2, "power": 40  },
+  { "id": 4,  "name": "Fouet Lianes",     "typeId": 5,  "passiveId": 0,  "categoryId": 1, "power": 45  },
+  { "id": 5,  "name": "Charge",           "typeId": 1,  "passiveId": 0,  "categoryId": 1, "power": 40  },
+
+  { "id": 6,  "name": "Griffes",          "typeId": 1,  "passiveId": 0,  "categoryId": 1, "power": 40  },
+  { "id": 7,  "name": "Vive-Attaque",     "typeId": 1,  "passiveId": 0,  "categoryId": 1, "power": 40  },
+
+  { "id": 8,  "name": "Lance-Flammes",    "typeId": 2,  "passiveId": 19, "categoryId": 2, "power": 90  },
+  { "id": 9,  "name": "Déflagration",     "typeId": 2,  "passiveId": 19, "categoryId": 2, "power": 110 },
+
+  { "id": 10, "name": "Bulle",            "typeId": 3,  "passiveId": 0,  "categoryId": 2, "power": 40  },
+  { "id": 11, "name": "Hydrocanon",       "typeId": 3,  "passiveId": 0,  "categoryId": 2, "power": 110 },
+
+  { "id": 12, "name": "Tonnerre",         "typeId": 4,  "passiveId": 20, "categoryId": 2, "power": 90  },
+  { "id": 13, "name": "Étincelle",        "typeId": 4,  "passiveId": 20, "categoryId": 1, "power": 65  },
+
+  { "id": 14, "name": "Tranch'Herbe",     "typeId": 5,  "passiveId": 0,  "categoryId": 1, "power": 55  },
+  { "id": 15, "name": "Lame Feuille",     "typeId": 5,  "passiveId": 0,  "categoryId": 1, "power": 90  },
+
+  { "id": 16, "name": "Laser Glace",      "typeId": 6,  "passiveId": 21, "categoryId": 2, "power": 90  },
+  { "id": 17, "name": "Souffle Glacé",    "typeId": 6,  "passiveId": 21, "categoryId": 2, "power": 60  },
+
+  { "id": 18, "name": "Poing Karaté",     "typeId": 7,  "passiveId": 0,  "categoryId": 1, "power": 50  },
+  { "id": 19, "name": "Close Combat",     "typeId": 7,  "passiveId": 22, "categoryId": 1, "power": 120 },
+
+  { "id": 20, "name": "Dard-Venin",       "typeId": 8,  "passiveId": 23, "categoryId": 1, "power": 15  },
+  { "id": 21, "name": "Bomb-Beurk",       "typeId": 8,  "passiveId": 23, "categoryId": 2, "power": 90  },
+
+  { "id": 22, "name": "Séisme",           "typeId": 9,  "passiveId": 0,  "categoryId": 1, "power": 100 },
+  { "id": 23, "name": "Tir de Boue",      "typeId": 9,  "passiveId": 22, "categoryId": 2, "power": 55  },
+
+  { "id": 24, "name": "Tornade",          "typeId": 10, "passiveId": 0,  "categoryId": 2, "power": 55  },
+  { "id": 25, "name": "Lame d'Air",       "typeId": 10, "passiveId": 0,  "categoryId": 2, "power": 75  },
+
+  { "id": 26, "name": "Choc Mental",      "typeId": 11, "passiveId": 0,  "categoryId": 2, "power": 65  },
+  { "id": 27, "name": "Rafale Psy",       "typeId": 11, "passiveId": 24, "categoryId": 2, "power": 90  },
+
+  { "id": 28, "name": "Piqûre",           "typeId": 12, "passiveId": 0,  "categoryId": 1, "power": 25  },
+  { "id": 29, "name": "Plaie Croix",      "typeId": 12, "passiveId": 0,  "categoryId": 1, "power": 80  },
+
+  { "id": 30, "name": "Jet-Pierres",      "typeId": 13, "passiveId": 0,  "categoryId": 1, "power": 25  },
+  { "id": 31, "name": "Lame de Roc",      "typeId": 13, "passiveId": 0,  "categoryId": 1, "power": 80  },
+
+  { "id": 32, "name": "Ball'Ombre",       "typeId": 14, "passiveId": 0,  "categoryId": 2, "power": 80  },
+  { "id": 33, "name": "Ombre Nocturne",   "typeId": 14, "passiveId": 3,  "categoryId": 3, "power": 0   },
+
+  { "id": 34, "name": "Dracosouffle",     "typeId": 15, "passiveId": 20, "categoryId": 2, "power": 60  },
+  { "id": 35, "name": "Dracogriffe",      "typeId": 15, "passiveId": 0,  "categoryId": 1, "power": 80  },
+
+  { "id": 36, "name": "Morsure",          "typeId": 16, "passiveId": 0,  "categoryId": 1, "power": 60  },
+  { "id": 37, "name": "Vibrobscur",       "typeId": 16, "passiveId": 0,  "categoryId": 2, "power": 80  },
+
+  { "id": 38, "name": "Griffe Acier",     "typeId": 17, "passiveId": 0,  "categoryId": 1, "power": 50  },
+  { "id": 39, "name": "Tête de Fer",      "typeId": 17, "passiveId": 0,  "categoryId": 1, "power": 80  },
+
+  { "id": 40, "name": "Vent Féérique",    "typeId": 18, "passiveId": 0,  "categoryId": 2, "power": 40  },
+  { "id": 41, "name": "Pouvoir Lunaire",  "typeId": 18, "passiveId": 22, "categoryId": 2, "power": 95  },
+
+  { "id": 42, "name": "Draco Meteor", "typeId": 15, "passiveId": 22, "categoryId": 2, "power": 130 },
+  { "id": 43, "name": "Exploforce", "typeId": 7, "passiveId": 0, "categoryId": 2, "power": 120 },
+  { "id": 44, "name": "Canicule", "typeId": 2, "passiveId": 19, "categoryId": 2, "power": 95 },
+  { "id": 45, "name": "Tempête Verte", "typeId": 5, "passiveId": 22, "categoryId": 2, "power": 130 },
+  { "id": 46, "name": "Fatal-Foudre", "typeId": 4, "passiveId": 20, "categoryId": 2, "power": 110 },
+  { "id": 47, "name": "Poing de Feu", "typeId": 2, "passiveId": 19, "categoryId": 1, "power": 75 },
+  { "id": 48, "name": "Poing Glace", "typeId": 6, "passiveId": 21, "categoryId": 1, "power": 75 },
+  { "id": 49, "name": "Poing Éclair", "typeId": 4, "passiveId": 20, "categoryId": 1, "power": 75 },
+  { "id": 50, "name": "Crocs Feu", "typeId": 2, "passiveId": 19, "categoryId": 1, "power": 65 },
+  { "id": 51, "name": "Nitrocharge", "typeId": 2, "passiveId": 25, "categoryId": 1, "power": 50 },
+  { "id": 52, "name": "Surf", "typeId": 3, "passiveId": 0, "categoryId": 2, "power": 90 },
+  { "id": 53, "name": "Cascade", "typeId": 3, "passiveId": 0, "categoryId": 1, "power": 80 },
+  { "id": 54, "name": "Hydroqueue", "typeId": 3, "passiveId": 0, "categoryId": 1, "power": 90 },
+  { "id": 55, "name": "Éclair Fou", "typeId": 4, "passiveId": 22, "categoryId": 1, "power": 90 },
+  { "id": 56, "name": "Fatal-Foudre", "typeId": 4, "passiveId": 20, "categoryId": 2, "power": 110 },
+  { "id": 57, "name": "Tempête Verte", "typeId": 5, "passiveId": 22, "categoryId": 2, "power": 130 },
+  { "id": 58, "name": "Canon Graine", "typeId": 5, "passiveId": 0, "categoryId": 2, "power": 80 },
+  { "id": 59, "name": "Tranch'Air", "typeId": 10, "passiveId": 24, "categoryId": 2, "power": 75 },
+  { "id": 60, "name": "Aéropique", "typeId": 10, "passiveId": 0, "categoryId": 1, "power": 60 },
+  { "id": 61, "name": "Poing Feu", "typeId": 2, "passiveId": 19, "categoryId": 1, "power": 75 },
+  { "id": 62, "name": "Poing Glace", "typeId": 6, "passiveId": 21, "categoryId": 1, "power": 75 },
+  { "id": 63, "name": "Poing Éclair", "typeId": 4, "passiveId": 20, "categoryId": 1, "power": 75 },
+  { "id": 64, "name": "Coup Bas", "typeId": 16, "passiveId": 0, "categoryId": 1, "power": 70 },
+  { "id": 65, "name": "Machouille", "typeId": 16, "passiveId": 26, "categoryId": 1, "power": 80 },
+  { "id": 66, "name": "Psyko", "typeId": 11, "passiveId": 28, "categoryId": 2, "power": 90 },
+  { "id": 67, "name": "Psykoud'Boul", "typeId": 11, "passiveId": 24, "categoryId": 2, "power": 80 },
+  { "id": 68, "name": "Éboulement", "typeId": 13, "passiveId": 24, "categoryId": 1, "power": 75 },
+  { "id": 69, "name": "Lame Sainte", "typeId": 7, "passiveId": 0, "categoryId": 1, "power": 90 },
+  { "id": 70, "name": "Mégacorne", "typeId": 12, "passiveId": 0, "categoryId": 1, "power": 120 },
+  { "id": 71, "name": "Vent Glace", "typeId": 6, "passiveId": 2, "categoryId": 2, "power": 55 },
+  { "id": 72, "name": "Griffe Ombre", "typeId": 14, "passiveId": 0, "categoryId": 1, "power": 70 },
+  { "id": 73, "name": "Pouvoir Antique", "typeId": 13, "passiveId": 5, "categoryId": 2, "power": 60 },
+  { "id": 74, "name": "Éclat Magique", "typeId": 18, "passiveId": 22, "categoryId": 2, "power": 80 },
+  { "id": 75, "name": "Câlinerie", "typeId": 18, "passiveId": 27, "categoryId": 1, "power": 90 }
+]

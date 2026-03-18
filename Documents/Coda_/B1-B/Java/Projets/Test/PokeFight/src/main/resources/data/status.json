@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "name": "Brûlure",
+    "passiveId": 1
+  },
+  {
+    "id": 2,
+    "name": "Paralysie",
+    "passiveId": 2
+  },
+  {
+    "id": 3,
+    "name": "Poison",
+    "passiveId": 3
+  },
+  {
+    "id": 4,
+    "name": "Gel",
+    "passiveId": 37
+  },
+  {
+    "id": 5,
+    "name": "Confusion",
+    "passiveId": 24
+  }
+]

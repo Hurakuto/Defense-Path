@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "name": "Potion",
+    "passiveId": 13
+  },
+  {
+    "id": 2,
+    "name": "Super Potion",
+    "passiveId": 14
+  },
+  {
+    "id": 3,
+    "name": "Hyper Potion",
+    "passiveId": 15
+  },
+  {
+    "id": 4,
+    "name": "Guérison",
+    "passiveId": 18
+  },
+  {
+    "id": 5,
+    "name": "Rappel",
+    "passiveId": 17
+  },
+  {
+    "id": 6,
+    "name": "Boost Attaque",
+    "passiveId": 32
+  },
+  {
+    "id": 7,
+    "name": "Boost Défense",
+    "passiveId": 33
+  },
+  {
+    "id": 8,
+    "name": "Boost Atk. Spé",
+    "passiveId": 34
+  },
+  {
+    "id": 9,
+    "name": "Boost Déf. Spé",
+    "passiveId": 35
+  },
+  {
+    "id": 10,
+    "name": "Boost Vitesse",
+    "passiveId": 36
+  },
+  {
+    "id": 11,
+    "name": "Jette Objet",
+    "passiveId": 38
+  }
+]

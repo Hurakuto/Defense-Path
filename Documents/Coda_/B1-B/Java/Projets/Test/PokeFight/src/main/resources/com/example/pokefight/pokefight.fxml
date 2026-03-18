@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.pokefight.GameController">
+   <children>
+      <Label layoutX="234.0" layoutY="182.0" text="PokeFight" textFill="#2d6a4f">
+         <font>
+            <Font name="System Bold" size="24.0" />
+         </font>
+      </Label>
+      <Label layoutX="200.0" layoutY="217.0" text="Fichier chargé avec succès !" />
+   </children>
+</AnchorPane>

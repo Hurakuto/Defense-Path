@@ -1,0 +1,55 @@
+/* ===== FOND D'ÉCRAN GLOBAL ===== */
+#global-background {
+    -fx-background-image: url('../image/wallpaper/wallpaper.jpg'); /* Vérifie ton chemin */
+    -fx-background-size: cover;
+    -fx-background-position: center center;
+}
+
+/* --- Fond d'écran --- */
+#start-menu-root {
+    -fx-background-image: url('../image/wallpaper/wallpaper.jpg');
+    -fx-background-size: cover;
+    -fx-background-position: center center;
+    -fx-background-repeat: no-repeat;
+}
+
+/* --- Titre du jeu (Style Pokémon) --- */
+#game-title {
+    -fx-font-size: 50px;
+    -fx-font-family: "Arial Black";
+    -fx-fill: #FFCB05; /* Jaune Pokémon */
+    -fx-stroke: #2A75BB; /* Bleu Pokémon */
+    -fx-stroke-width: 3px;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.6), 10, 0, 0, 5); /* Petite ombre portée */
+}
+
+/* --- Bouton Jouer --- */
+.start-button {
+    -fx-background-color: #CC0000; /* Rouge Pokeball */
+    -fx-text-fill: white;
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-font-family: "Arial";
+    -fx-background-radius: 30; /* Bords arrondis */
+    -fx-border-radius: 30;
+    -fx-border-color: white;
+    -fx-border-width: 4px;
+    -fx-padding: 15px 30px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.4), 5, 0, 0, 3);
+}
+
+/* Effet quand on passe la souris sur le bouton */
+.start-button:hover {
+    -fx-background-color: #FF0000; /* Rouge plus vif */
+    -fx-cursor: hand;
+    -fx-scale-x: 1.05; /* Grossit un peu le bouton */
+    -fx-scale-y: 1.05;
+}
+
+/* Effet quand on clique sur le bouton */
+.start-button:pressed {
+    -fx-background-color: #990000;
+    -fx-scale-x: 0.95;
+    -fx-scale-y: 0.95;
+}

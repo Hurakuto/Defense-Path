@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Restes",
+    "passiveId": 4
+  },
+  {
+    "id": 2,
+    "name": "Ballon",
+    "passiveId": 9
+  },
+  {
+    "id": 3,
+    "name": "Lunettes Noires",
+    "passiveId": 10
+  },
+  {
+    "id": 20,
+    "name": "Baie Sitrus",
+    "passiveId": 11
+  },
+  {
+    "id": 5,
+    "name": "Ceinture Force",
+    "passiveId": 12
+  },
+  {
+    "id": 6,
+    "name": "Bandeau Choix",
+    "passiveId": 5
+  },
+  {
+    "id": 7,
+    "name": "Mouchoir Choix",
+    "passiveId": 6
+  },
+  {
+    "id": 8,
+    "name": "Lunettes Choix",
+    "passiveId": 7
+  },
+  {
+    "id": 9,
+    "name": "Veste de Combat",
+    "passiveId": 8
+  },
+  {
+    "id": 10,
+    "name": "Orbe Vie",
+    "passiveId": 29
+  },
+  {
+    "id": 11,
+    "name": "Ceinture Pro",
+    "passiveId": 30
+  },
+  {
+    "id": 12,
+    "name": "Casque Brut",
+    "passiveId": 31
+  }
+]

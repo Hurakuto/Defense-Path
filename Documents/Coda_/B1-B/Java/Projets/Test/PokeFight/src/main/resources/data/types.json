@@ -1,0 +1,128 @@
+[
+  {
+    "id": 1,
+    "name": "Normal",
+    "strength": [],
+    "weakness": [13, 17],
+    "immunity": [14]
+  },
+  {
+    "id": 2,
+    "name": "Fire",
+    "strength": [5, 6, 12, 17],
+    "weakness": [2, 3, 13, 15],
+    "immunity": []
+  },
+  {
+    "id": 3,
+    "name": "Water",
+    "strength": [2, 9, 13],
+    "weakness": [3, 5, 15],
+    "immunity": []
+  },
+  {
+    "id": 4,
+    "name": "Electric",
+    "strength": [3, 10],
+    "weakness": [4, 5, 15],
+    "immunity": [9]
+  },
+  {
+    "id": 5,
+    "name": "Grass",
+    "strength": [3, 9, 13],
+    "weakness": [2, 5, 8, 10, 12, 15, 17],
+    "immunity": []
+  },
+  {
+    "id": 6,
+    "name": "Ice",
+    "strength": [5, 9, 10, 15],
+    "weakness": [2, 3, 6, 17],
+    "immunity": []
+  },
+  {
+    "id": 7,
+    "name": "Fighting",
+    "strength": [1, 6, 13, 16, 17],
+    "weakness": [8, 10, 11, 12, 18],
+    "immunity": [14]
+  },
+  {
+    "id": 8,
+    "name": "Poison",
+    "strength": [5, 18],
+    "weakness": [8, 9, 13, 14],
+    "immunity": [17]
+  },
+  {
+    "id": 9,
+    "name": "Ground",
+    "strength": [2, 4, 8, 13, 17],
+    "weakness": [5, 12],
+    "immunity": [10]
+  },
+  {
+    "id": 10,
+    "name": "Flying",
+    "strength": [5, 7, 12],
+    "weakness": [4, 13, 17],
+    "immunity": []
+  },
+  {
+    "id": 11,
+    "name": "Psychic",
+    "strength": [7, 8],
+    "weakness": [11, 17],
+    "immunity": [16]
+  },
+  {
+    "id": 12,
+    "name": "Bug",
+    "strength": [5, 11, 16],
+    "weakness": [2, 7, 8, 10, 14, 17, 18],
+    "immunity": []
+  },
+  {
+    "id": 13,
+    "name": "Rock",
+    "strength": [2, 6, 10, 12],
+    "weakness": [7, 9, 17],
+    "immunity": []
+  },
+  {
+    "id": 14,
+    "name": "Ghost",
+    "strength": [11, 14],
+    "weakness": [16],
+    "immunity": [1]
+  },
+  {
+    "id": 15,
+    "name": "Dragon",
+    "strength": [15],
+    "weakness": [17],
+    "immunity": [18]
+  },
+  {
+    "id": 16,
+    "name": "Dark",
+    "strength": [11, 14],
+    "weakness": [7, 16, 18],
+    "immunity": []
+  },
+  {
+    "id": 17,
+    "name": "Steel",
+    "strength": [6, 13, 18],
+    "weakness": [2, 3, 4, 17],
+    "immunity": []
+  },
+  {
+    "id": 18,
+    "name": "Fairy",
+    "strength": [7, 15, 16],
+    "weakness": [2, 8, 17],
+    "immunity": []
+  }
+]

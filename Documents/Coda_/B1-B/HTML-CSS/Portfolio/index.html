@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="index.css">
+  <link rel="icon" type="image/png" href="images/dev.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lobster+Two&family=Momo+Signature&display=swap" rel="stylesheet">
+  <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const target = document.getElementById("presentation");
+      const observer = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            target.classList.add("visible");
+            observer.unobserve(target);
+          }
+        });
+      });
+      observer.observe(target);
+    });
+  </script>
+</head>
+<body>
+  <header>
+    <h2>Accueil</h2>
+  </header>
+
+  <main>
+    <h3>Bienvenue sur mon Portfolio !</h3>
+    <fieldset id="alternance">
+      <legend> Recherche d'Alternance </legend>
+      <p id="annonce">
+        Je suis à la recherche d'une alternance développeur Fullstack.<br><br>
+        De septembre 2026 à juillet 2028 : 3 semaines entreprise / 1 semaine cours.<br><br>
+        Retrouvez mes coordonnées et mon CV dans <a href="contacts.html">Mes Contacts</a>.
+      </p>
+    </fieldset>
+
+    <section id="presentation">
+      <p>
+        Je m'appelle Robin DELAYRE.<br>
+        J'ai 17 ans et je suis étudiant à Coda à Orléans (45).<br>
+        Passionné d'informatique, mon rêve est de travailler dans une compagnie de jeux-vidéo ou, pourquoi pas, d'en créer moi-même.
+      </p>
+    </section>
+
+    <nav id="nav">
+      <h6><a href="projets.html">Mes Projets</a></h6>
+      <h6><a href="contacts.html">Mes Contacts</a></h6>
+    </nav>
+  </main>
+
+  <footer></footer>
+</body>
+</html>

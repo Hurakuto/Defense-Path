@@ -1,0 +1,14 @@
+#icon {
+  position: absolute;
+  left: 10px;
+  top: 10px;
+  font-size: clamp(3em, 10vw, 6em);
+  color: #07335c;
+}
+
+/* Titre principal */
+h2 {
+  font-family: 'Lobster Two', cursive;
+  font-size: clamp(2rem, 10vw, 6rem);
+  text-align: center;
+}

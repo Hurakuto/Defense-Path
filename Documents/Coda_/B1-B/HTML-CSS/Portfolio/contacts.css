@@ -1,0 +1,339 @@
+
+/* Box sizing rules */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Prevent font size inflation */
+html {
+  -moz-text-size-adjust: none;
+  -webkit-text-size-adjust: none;
+  text-size-adjust: none;
+}
+
+/* Remove default margin in favour of better control in authored CSS */
+body, h1, h2, h3, h4, p,
+figure, blockquote, dl, dd {
+  margin-block-end: 0;
+}
+
+/* Remove list styles on ul, ol elements with a list role, which suggests default styling will be removed */
+ul[role='list'],
+ol[role='list'] {
+  list-style: none;
+}
+
+/* Set core body defaults */
+body {
+  min-height: 100vh;
+  line-height: 1.5;
+}
+
+/* Set shorter line heights on headings and interactive elements */
+h1, h2, h3, h4,
+button, input, label {
+  line-height: 1.1;
+}
+
+/* Balance text wrapping on headings */
+h1, h2,
+h3, h4 {
+  text-wrap: balance;
+}
+
+/* A elements that don't have a class get default styles */
+a:not([class]) {
+  text-decoration-skip-ink: auto;
+  color: currentColor;
+}
+
+/* Make images easier to work with */
+img,
+picture {
+  max-width: 100%;
+  display: block;
+}
+
+/* Inherit fonts for inputs and buttons */
+input, button,
+textarea, select {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+/* Make sure textareas without a rows attribute are not tiny */
+textarea:not([rows]) {
+  min-height: 10em;
+}
+
+/* Anything that has been anchored to should have extra scroll margin */
+:target {
+  scroll-margin-block: 5ex;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color:#080119;
+    overflow-x: hidden;
+}
+
+header{
+    background: linear-gradient(to bottom, #9f51f2, #080119);
+    color: rgb(255, 255, 255);
+    width: 100vw;
+    height: 200px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+h2{
+    filter: drop-shadow(25px 25px 5px #9f51f2);
+}
+
+#welcome{
+    text-align: center;
+    font-size: clamp(1.5rem, 5vw, 3rem);
+    margin: 3rem 0;
+    color: #9f51f2;
+    font-family: "Momo Signature";
+    margin-top: 40px;
+    padding-left: 40px; padding-right: 40px;
+}
+
+div, a{
+    color: #ffffff;
+    text-decoration: none;
+}
+
+h3 :hover{
+    color: rgb(90, 242, 161);
+    transition: color 0.5s ease;
+}
+
+fieldset{
+    margin: 0 auto;
+    width: 80%;
+    padding: 2rem;
+    border-radius: 2rem;
+    border-color: #9f51f2;
+    font-family: monospace;
+}
+
+#f_email {
+  width: 90vw;
+  max-width: 800px;
+  margin: 5vh auto;
+  padding: 2rem;
+  border-radius: 2rem;
+  border: 2px solid #9f51f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+
+legend{
+    color: #9f51f2;
+  font-size: clamp(1.5rem, 5vw, 3rem);
+    margin-left: clamp(10px, 10vw, 100px);
+    font-family: "Lobster Two";
+}
+
+#f_email input,
+#f_email textarea {
+  width: 100%;
+  max-width: 600px;
+  padding: 0.8rem;
+  font-size: 1rem;
+  background-color: transparent;
+  color: white;
+  border: none;
+  border-bottom: 1px solid #9f51f2;
+  resize: none;
+}
+
+
+/* input{
+    margin-left: 5vw;
+    margin-top: 5vh;
+    width: clamp(200px, 80vw, 600px);
+    text-align: start;
+    background-color: transparent;
+    color: white;
+    border: none;
+} */
+
+input:focus{
+    filter: drop-shadow(25px 25px 1px #9f51f2);
+    outline: none;
+}
+
+/* #message {
+    width: clamp(250px, 300vw, 1000px);
+    height: 27vh;
+    margin-top: 5vh;
+    margin-left: 4vw;
+    font-size: large;
+    background-color: transparent;
+    color: white;
+    border: none;
+    resize: none;
+} */
+
+#message:focus{
+    filter: drop-shadow(25px 25px 1px #9f51f2);
+    outline: #9f51f2;
+}
+
+#message:focus::-webkit-scrollbar{
+    display:none;
+}
+
+button{
+    background-color: transparent;
+    margin-top: 28px;
+    margin-left: 2vw;
+    font-size: clamp(1rem, 0.4vw, 1.4rem);
+    border: none;
+    color: #9f51f2;
+    font-family: "Momo Signature";
+}
+
+#f_autres {
+  width: 90vw;
+  max-width: 1000px;
+  margin: 5vh auto;
+  padding: 2rem;
+  border-radius: 2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+
+#f_autres div {
+  background-color: rgba(255, 255, 255, 0.05);
+  padding: 1rem;
+  border-radius: 1rem;
+  text-align: center;
+  font-family: "Momo Signature";
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+p {
+    font-size: clamp(0.6rem, 2vw, 1.5rem);
+}
+
+a{
+    font-size: clamp(0.4rem, 2vw, 1.2rem);
+}
+
+#f_autres div a:hover{
+    color:#9f51f2
+}
+
+footer{
+    height: 120px;
+}
+
+@media only screen and (max-width: 575px) {
+  #f_email {
+    width: 90vw;
+    padding: 1rem;
+  }
+
+  legend {
+    font-size: clamp(1.2rem, 5vw, 2rem);
+    margin-left: 0;
+    text-align: center;
+  }
+
+  input, #message {
+    margin-left: 0;
+    display: block;
+    margin: 2vh auto;
+  }
+
+  button {
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  #f_email {
+    width: 90vw;
+    padding: 1rem;
+    margin: 5vh auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #f_email legend {
+    font-size: clamp(1.2rem, 5vw, 2rem);
+    margin-left: 0;
+    text-align: center;
+  }
+
+  #f_email input,
+  #f_email textarea {
+    width: 90%;
+    margin: 1rem 0;
+    font-size: 1rem;
+  }
+
+  #objet {
+    margin-left: 0;
+  }
+
+  #message {
+    height: 20vh;
+  }
+
+  #f_email button {
+    margin: 1rem auto;
+    display: block;
+    font-size: 1.2rem;
+  }
+
+  #f_autres {
+    width: 90vw;
+    padding: 1rem;
+    margin: 5vh auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #f_autres legend {
+    font-size: clamp(1.2rem, 5vw, 2rem);
+    margin-left: 0;
+    text-align: center;
+  }
+
+  #f_autres div {
+    width: 90%;
+    margin: 1rem 0;
+    text-align: center;
+  }
+
+  #f_autres div a,
+  #f_autres div p {
+    font-size: clamp(0.9rem, 2.5vw, 1.2rem);
+    word-break: break-word;
+  }
+}

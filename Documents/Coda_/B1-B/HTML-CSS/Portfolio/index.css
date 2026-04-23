@@ -1,0 +1,147 @@
+/* Reset & base styles */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  text-size-adjust: none;
+}
+
+body {
+  font-family: sans-serif;
+  background-color: #080119;
+  color: white;
+  line-height: 1.5;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Header */
+header {
+  background: linear-gradient(to bottom, #bbd044, #080119);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+h2 {
+  font-family: 'Lobster Two', cursive;
+  font-size: clamp(2rem, 10vw, 6rem);
+  filter: drop-shadow(25px 25px 5px #bbd044);
+}
+
+/* Welcome */
+h3 {
+  font-family: 'Momo Signature', cursive;
+  font-size: clamp(1.5rem, 5vw, 3rem);
+  text-align: center;
+  margin: 3rem 0;
+  color: #bbd044;
+    margin-top: 40px;
+  padding-left: 40px; padding-right: 40px;
+}
+
+/* Alternance */
+#alternance {
+  margin: 0 auto;
+  width: 80%;
+  padding: 2rem;
+  border-radius: 2rem;
+  border: 2px solid #fd4e4e;
+  font-family: monospace;
+}
+
+legend {
+  font-family: 'Lobster Two', cursive;
+  font-size: clamp(1.5rem, 5vw, 3rem);
+  color: #ff9d9d;
+}
+
+/* Annonce */
+#annonce {
+  font-size: clamp(1rem, 2vw, 1.5rem);
+  text-align: center;
+  margin-top: 1rem;
+}
+
+#annonce a {
+  color: white;
+  text-decoration: none;
+}
+
+#annonce a:hover {
+  color: rgb(90, 242, 161);
+  transition: color 0.5s ease;
+}
+
+/* Présentation */
+#presentation {
+  width: 80%;
+  margin: 5%;
+  padding: 2rem;
+  background-color: #190f2d;
+  border-radius: 2rem;
+  opacity: 0.4;
+  filter: blur(18px);
+  transition: all 1.5s ease;
+}
+
+#presentation.visible {
+  opacity: 1;
+  transform: translateX(5%);
+  filter: drop-shadow(25px 25px 10px #bbd044) blur(0);
+}
+
+#presentation p {
+  font-family: monospace;
+  font-size: clamp(1rem, 2vw, 1.5rem);
+  text-align: center;
+}
+
+/* Navigation */
+#nav {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin: 5rem 0;
+  flex-wrap: wrap;
+}
+
+h6 {
+  font-family: 'Momo Signature', cursive;
+  font-size: clamp(1.2rem, 4vw, 2.5rem);
+  color: #B2B2B2;
+}
+
+h6 a {
+  text-decoration: none;
+  color: inherit;
+}
+
+h6 a:hover {
+  color: rgb(90, 242, 161);
+  transition: color 0.5s ease;
+}
+
+/* Footer */
+footer {
+  height: 100px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  #nav {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #presentation {
+    padding: 1rem;
+  }
+}
